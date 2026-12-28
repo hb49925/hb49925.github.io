@@ -3,50 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Harry Barr</title>
-    <meta name="description" content="The personal website of Harry Barr.">
 
     <style>
-        body {
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
             min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            background-color: #111827;
+            background: #080f1e;
+            font-family: Arial, Helvetica, sans-serif;
             color: #ffffff;
-            font-family: Arial, sans-serif;
+        }
+
+        .container {
             text-align: center;
         }
 
         h1 {
-            font-size: 48px;
-            margin-bottom: 15px;
+            font-size: clamp(48px, 8vw, 84px);
+            font-weight: 400;
+            letter-spacing: -3px;
+            margin-bottom: 45px;
         }
 
-        a {
-            color: #8cb9d9;
+        .linkedin {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            color: #aabbd0;
             text-decoration: none;
             font-size: 17px;
+            transition: opacity 0.3s ease;
         }
 
-        a:hover {
-            text-decoration: underline;
+        .linkedin:hover {
+            opacity: 0.65;
+        }
+
+        .linkedin svg {
+            width: 32px;
+            height: 32px;
+            fill: #8cb9e8;
+        }
+
+        .divider {
+            width: 1px;
+            height: 30px;
+            background: #53647b;
+        }
+
+        .arrow {
+            font-size: 21px;
         }
     </style>
 </head>
 
 <body>
 
-    <main>
-        <h1>I'm Harry Barr.</h1>
+    <main class="container">
 
-        <a href="https://www.linkedin.com/in/harrypbarr/"
+        <h1>Harry Barr</h1>
+
+        <a class="linkedin"
+           href="https://www.linkedin.com/in/harrypbarr/"
            target="_blank"
-           rel="noopener noreferrer">
-            LinkedIn ↗
+           rel="noopener noreferrer"
+           aria-label="Visit Harry Barr's LinkedIn profile">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.45 2H3.55C2.7 2 2 2.67 2 3.5v17c0 .83.7 1.5 1.55 1.5h16.9c.85 0 1.55-.67 1.55-1.5v-17c0-.83-.7-1.5-1.55-1.5zM8 19H5V9h3v10zM6.5 7.7a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4zM19 19h-3v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V19h-3V9h2.88v1.37h.04c.4-.76 1.38-1.57 2.84-1.57 3.04 0 3.6 2 3.6 4.6V19z"/>
+            </svg>
+
+            <span class="divider"></span>
+
+            <span>LinkedIn</span>
+            <span class="arrow">↗</span>
+
         </a>
+
     </main>
 
 </body>
